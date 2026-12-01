@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kas Kelas - SMAN 1 Krian</title>
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#14345c',
+                            900: '#0f294a',
+                            950: '#091b33',
+                        },
+                        gold: {
+                            400: '#f59e0b',
+                            500: '#d97706',
+                            600: '#b45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-[100dvh] w-full bg-slate-100 text-slate-900 flex flex-col overflow-x-hidden selection:bg-gold-500 selection:text-white">
+
+    <!-- Header Identitas SMAN 1 Krian -->
+    <header class="bg-gradient-to-r from-navy-950 via-navy-900 to-navy-800 text-white shadow-lg sticky top-0 z-30 backdrop-blur-md bg-opacity-95">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 sm:py-4 flex items-center justify-between gap-3">
+            <!-- Logo Perisai + Judul -->
+            <div class="flex items-center gap-3 min-w-0">
+                <img src="cropped-logo-smanika-png-3240x3240-01.png" alt="SMANIKA" class="w-10 h-10 object-contain drop-shadow-md">
+                <div class="truncate">
+                    <h1 class="font-display text-base sm:text-xl font-extrabold tracking-tight truncate text-white">
+                        KAS X-7 SMAN 1 KRIAN
+                    </h1>
+                    <p class="text-[11px] sm:text-xs text-gold-400 font-medium tracking-wide uppercase">REKAPITULASI KAS KELAS</p>
+                </div>
+            </div>
+            
+            <!-- Tombol Navigasi Header -->
+            <div class="flex items-center gap-1.5 sm:gap-2">
+                <a href="eror.html" class="px-3 py-1.5 rounded-xl border border-white/20 bg-white/10 hover:bg-white/20 text-xs font-semibold tracking-wider transition-all shadow-sm">PROFIL</a>
+                <a href="eror.html" class="px-3 py-1.5 rounded-xl border border-white/20 bg-white/10 hover:bg-white/20 text-xs font-semibold tracking-wider transition-all shadow-sm">NOTASI</a>
+                <a href="BERITA.html.html" class="px-3 py-1.5 rounded-xl border border-white/20 bg-white/10 hover:bg-white/20 text-xs font-semibold tracking-wider transition-all shadow-sm">BERITA</a>
+                <a href="index.html" class="px-3 py-1.5 rounded-xl border border-gold-500/50 bg-gold-500/20 hover:bg-gold-500/30 text-gold-400 text-xs font-bold tracking-wider transition-all shadow-sm">KELUAR</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="flex-1 w-full max-w-5xl mx-auto px-3.5 sm:px-6 py-5 sm:py-7 space-y-5 sm:space-y-6">
+        <!-- Kotak Kutipan Inspiratif (Quotes) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div class="bg-gradient-to-br from-white to-slate-50 p-4 sm:p-5 rounded-3xl border border-slate-200/80 shadow-sm flex items-start gap-3">
+                <span class="text-2xl text-gold-500 font-serif leading-none">“</span>
+                <p class="font-serif italic text-xs sm:text-sm text-slate-700 leading-relaxed">
+                    Pendidikan adalah senjata paling kuat di dunia, karena dengan pendidikan kamu dapat mengubah dunia.
+                    <span class="block not-italic font-sans font-bold text-[10px] text-navy-900 mt-1 uppercase tracking-wider">— Nelson Mandela</span>
+                </p>
+            </div>
+            <div class="bg-gradient-to-br from-white to-slate-50 p-4 sm:p-5 rounded-3xl border border-slate-200/80 shadow-sm flex items-start gap-3">
+                <span class="text-2xl text-gold-500 font-serif leading-none">“</span>
+                <p class="font-serif italic text-xs sm:text-sm text-slate-700 leading-relaxed">
+                    Jangan biarkan uang menguasai hidupmu, sebaliknya, kuasailah uangmu agar dapat menjalani hidup sesuai dengan nilai dan tujuanmu.
+                    <span class="block not-italic font-sans font-bold text-[10px] text-navy-900 mt-1 uppercase tracking-wider">— Financial Wisdom</span>
+                </p>
+            </div>
+        </div>
+
+        <!-- Bar Kontrol: Pencarian & Filter Status -->
+        <section class="bg-white rounded-3xl p-3.5 sm:p-5 shadow-sm border border-slate-200/80">
+            <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
+                <!-- Input Pencarian -->
+                <div class="relative flex-1">
+                    <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Cari nama siswa atau nomor absen..."
+                        class="w-full pl-10 pr-4 py-2.5 rounded-2xl border border-slate-200 bg-slate-50 text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-navy-900 transition-all shadow-inner"
+                    >
+                </div>
+
+                <!-- Pill Filter Status -->
+                <div class="flex bg-slate-100 p-1 rounded-2xl w-full sm:w-auto shrink-0" role="group" aria-label="Filter status pembayaran">
+                    <button type="button" data-filter="semua" class="filter-btn flex-1 sm:flex-initial px-3.5 py-1.5 rounded-xl text-xs font-bold bg-navy-900 text-white shadow-sm transition-all cursor-pointer">
+                        Semua
+                    </button>
+                    <button type="button" data-filter="menunggak" class="filter-btn flex-1 sm:flex-initial px-3.5 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:text-navy-900 transition-all cursor-pointer">
+                        Menunggak
+                    </button>
+                    <button type="button" data-filter="lunas" class="filter-btn flex-1 sm:flex-initial px-3.5 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:text-navy-900 transition-all cursor-pointer">
+                        Lunas
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabel Kas Siswa Read-Only (Urutan Ketat: ABSEN - NAMA - TUNGGAKAN - STATUS) -->
+        <section class="bg-white rounded-3xl shadow-sm border border-slate-200/80 overflow-hidden">
+            <!-- Header 4 Kolom -->
+            <div class="grid grid-cols-12 gap-2 sm:gap-4 px-3 sm:px-6 py-3.5 bg-navy-900 text-white text-[11px] sm:text-xs font-display font-bold uppercase tracking-wider items-center">
+                <div class="col-span-2 sm:col-span-1 text-center">Absen</div>
+                <div class="col-span-4 sm:col-span-5">Nama</div>
+                <div class="col-span-3 sm:col-span-3 text-right">Tunggakan</div>
+                <div class="col-span-3 sm:col-span-3 text-center">Status</div>
+            </div>
+
+            <!-- Kontainer Daftar Siswa -->
+            <div id="studentListContainer" class="divide-y divide-slate-100/80">
+                <!-- Diisi otomatis via JavaScript -->
+            </div>
+
+            <!-- Tampilan Kosong Saat Filter/Cari Tidak Ditemukan -->
+            <div id="emptyState" class="hidden py-12 px-4 text-center">
+                <div class="w-12 h-12 mx-auto rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mb-3">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <p class="font-display font-bold text-navy-900 text-base">Data siswa tidak ditemukan</p>
+                <p class="text-xs text-slate-500 mt-1">Coba ubah kata kunci pencarian atau pilih filter status lainnya.</p>
+            </div>
+        </section>
+
+        <!-- Footer Informasi -->
+        <footer class="text-center text-xs text-slate-400 pb-6 pt-2">
+            <p>Daftar Resmi Kas Kelas &bull; BY RafkaxKaka, 2026</p>
+            <p>Update terakhir 1 Desember 2026 - versi 1.00</p>
+        </footer>
+    </main>
+
+    <script>
+        // =========================================================================
+        // DATA SISWA & TUNGGAKAN KAS (EDIT LANGSUNG DI BAGIAN INI)
+        // Ubah nama siswa atau nominal 'tunggakan' (isi 0 jika sudah Lunas).
+        // =========================================================================
+        const DATA_SISWA_KAS = [
+            { absen: 1,  nama: 'AHMAD FACHRI NUR AZZAM',    tunggakan: 0 },
+            { absen: 2,  nama: 'ADINDA AULIA DZULFA', tunggakan: 20000 },
+            { absen: 3,  nama: 'ADINDA MARETA T',    tunggakan: 5000 },
+            { absen: 4,  nama: 'AHMAD KAFABIH ALIVIAN',      tunggakan: 10000 },
+            { absen: 5,  nama: 'AKBAR IBRAHIM',     tunggakan: 10000 },
+            { absen: 6,  nama: 'AKMA NABILA FAIQOH',  tunggakan: 5000 },
+            { absen: 7,  nama: 'ALESHA ABDILLAH A.D',    tunggakan: 30000 },
+            { absen: 8,  nama: 'ALIEF RAMADHAN ECONOV',      tunggakan: 20000 },
+            { absen: 9,  nama: 'ANDIRA ALTHA MAYLA',   tunggakan: 20000 },
+            { absen: 10, nama: 'ARGA PRATAMA',     tunggakan: 10000 },
+            { absen: 11, nama: 'ARTALITA YUNIAR S',   tunggakan: 0 },
+            { absen: 12, nama: 'BRILLIAN MESSI OZORA',     tunggakan: 30000 },
+            { absen: 13, nama: 'DANU AERLANGGA',   tunggakan: 7000 },
+            { absen: 14, nama: 'EKA INDI NUR A',     tunggakan: 0 },
+            { absen: 15, nama: 'HAYFA ARETHA ZIZI',   tunggakan: 20000 },
+            { absen: 16, nama: 'IFWAT ROSSIE A',     tunggakan: 5000 },
+            { absen: 17, nama: 'KEYLIN NICHELLE TANAKA',   tunggakan: 20000 },
+            { absen: 18, nama: 'LOVELY CANTIKA DE PUTRI',     tunggakan: 0 },
+            { absen: 19, nama: 'MUFIDAH DINDA NUR S',   tunggakan: 5000 },
+            { absen: 20, nama: 'MUHAMMAD ADIB ISFAHREZA',     tunggakan: 15000 },
+            { absen: 21, nama: 'MUHAMMAD ADZAM SOLAHUDIN',   tunggakan: 5000 },
+            { absen: 22, nama: 'MUHAMMAD ZAFFIE BALYA B',     tunggakan: 5000 },
+            { absen: 23, nama: 'NIKITA PUTRI ALI',   tunggakan: 10000 },
+            { absen: 24, nama: 'NISA DWI PUTRI',     tunggakan: 25000 },
+            { absen: 25, nama: 'PUTRI DEWI NUR AINI',   tunggakan: 0 },
+            { absen: 26, nama: 'RAFKA ARDIAN SAPUTRA',     tunggakan: 30000 },
+            { absen: 27, nama: 'RENGGA WAHYU SAPUTRA',   tunggakan: 0 },
+            { absen: 28, nama: 'RIZKIA BENING SANTOSO',     tunggakan: 5000 },
+            { absen: 29, nama: 'SAYYIDAH SOFI',   tunggakan: 5000 },
+            { absen: 30, nama: 'STEVY BALQIS R.W',     tunggakan: 5000 },
+            { absen: 31, nama: 'SYAFIQ ALVARO',   tunggakan: 0 },
+            { absen: 32, nama: 'THUFAILAH AZKA F',     tunggakan: 5000 },
+            { absen: 33, nama: 'WULAN DWI R',   tunggakan: 15000 },
+            { absen: 34, nama: 'YASMIN ANINDYA ALIM',     tunggakan: 0 },
+            { absen: 35, nama: 'YUSUP KURNIA RAHMAN',   tunggakan: 40000 },
+            { absen: 36, nama: 'ZAFIRA HASYA P.M',     tunggakan: 5000 }
+        ];
+
+        let currentFilter = 'semua';
+        let searchQuery = '';
+
+        // Format Angka ke Rupiah
+        function formatRupiah(angka) {
+            return 'Rp ' + Number(angka || 0).toLocaleString('id-ID');
+        }
+
+        // Sanitasi teks aman HTML
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // Render Daftar Siswa
+        function renderStudentList() {
+            const sortedStudents = [...DATA_SISWA_KAS].sort((a, b) => Number(a.absen) - Number(b.absen));
+
+            const filtered = sortedStudents.filter(siswa => {
+                const matchesQuery =
+                    siswa.nama.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                    String(siswa.absen).includes(searchQuery.trim());
+
+                if (!matchesQuery) return false;
+                if (currentFilter === 'lunas') return Number(siswa.tunggakan) === 0;
+                if (currentFilter === 'menunggak') return Number(siswa.tunggakan) > 0;
+                return true;
+            });
+
+            const container = document.getElementById('studentListContainer');
+            const emptyState = document.getElementById('emptyState');
+
+            if (filtered.length === 0) {
+                container.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+
+            container.innerHTML = filtered.map(siswa => {
+                const isLunas = Number(siswa.tunggakan) === 0;
+                const badgeClass = isLunas
+                    ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                    : 'bg-rose-50 text-rose-700 border-rose-200';
+                const badgeLabel = isLunas ? 'Lunas' : 'Menunggak';
+                const amountClass = isLunas
+                    ? 'text-slate-400 font-medium'
+                    : 'text-rose-600 font-extrabold';
+
+                return `
+                    <div class="grid grid-cols-12 gap-2 sm:gap-4 px-3 sm:px-6 py-3.5 sm:py-4 items-center hover:bg-slate-50/80 transition-colors">
+                        <!-- 1. ABSEN -->
+                        <div class="col-span-2 sm:col-span-1 flex justify-center">
+                            <span class="w-7 h-7 sm:w-9 sm:h-9 rounded-xl bg-navy-900/5 text-navy-900 font-display font-extrabold text-xs sm:text-sm flex items-center justify-center border border-navy-900/10 shadow-sm">
+                                ${String(siswa.absen).padStart(2, '0')}
+                            </span>
+                        </div>
+
+                        <!-- 2. NAMA -->
+                        <div class="col-span-4 sm:col-span-5 min-w-0">
+                            <p class="font-semibold text-navy-900 text-xs sm:text-sm leading-snug break-words">
+                                ${escapeHtml(siswa.nama)}
+                            </p>
+                        </div>
+
+                        <!-- 3. TUNGGAKAN -->
+                        <div class="col-span-3 sm:col-span-3 text-right">
+                            <span class="font-display text-xs sm:text-sm ${amountClass} whitespace-nowrap">
+                                ${formatRupiah(siswa.tunggakan)}
+                            </span>
+                        </div>
+
+                        <!-- 4. STATUS -->
+                        <div class="col-span-3 sm:col-span-3 flex justify-center">
+                            <span class="inline-flex items-center justify-center px-2.5 py-1 rounded-full text-[10px] sm:text-xs font-bold border ${badgeClass} whitespace-nowrap shadow-xs">
+                                ${badgeLabel}
+                            </span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Event Pencarian
+        document.getElementById('searchInput').addEventListener('input', function (e) {
+            searchQuery = e.target.value;
+            renderStudentList();
+        });
+
+        // Event Filter Status
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                currentFilter = this.dataset.filter;
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+                    b.classList.add('text-slate-600');
+                });
+                this.classList.remove('text-slate-600');
+                this.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+                renderStudentList();
+            });
+        });
+
+        // Inisialisasi awal
+        renderStudentList();
+    </script>
+</body>
+</html>

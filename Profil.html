@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berita X-7 - SMAN 1 Krian</title>
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#14345c',
+                            900: '#0f294a',
+                            950: '#091b33',
+                        },
+                        gold: {
+                            400: '#f59e0b',
+                            500: '#d97706',
+                            600: '#b45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .grup-tombol {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+        }
+
+        .notifikasi-popup button {
+            background-color: #e24800;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .notifikasi-popup button:hover,
+        .notifikasi-popup button:active {
+            background-color: #b83a00;
+        }
+
+        .notifikasi-popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 90%;
+            max-width: 380px;
+            padding: 24px;
+            background-color: aquamarine;
+            border: 2px solid #008b8b;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+            z-index: 1000;
+            text-align: center;
+        }
+         .gambar-tengah {
+    display: block;
+    margin: 0 auto;
+    width: auto;
+    height: 150px;
+  }
+    .siswa {
+        color: blue;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    </style>
+</head>
+<body class="min-h-[100dvh] w-full bg-slate-100 text-slate-900 flex flex-col overflow-x-hidden selection:bg-gold-500 selection:text-white">
+
+    <!-- Header Identitas SMAN 1 Krian -->
+    <header class="bg-gradient-to-r from-navy-950 via-navy-900 to-navy-800 text-white shadow-lg sticky top-0 z-30 backdrop-blur-md bg-opacity-95">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 sm:py-4 flex items-center justify-between gap-3">
+            <!-- Logo Perisai + Judul -->
+            <div class="flex items-center gap-3 min-w-0">
+                <img src="cropped-logo-smanika-png-3240x3240-01.png" alt="SMANIKA" class="w-10 h-10 object-contain drop-shadow-md">
+                <div class="truncate">
+                    <h1 class="font-display text-base sm:text-xl font-extrabold tracking-tight truncate text-white">
+                        KAS X-7 SMAN 1 KRIAN
+                    </h1>
+                    <p class="text-[11px] sm:text-xs text-gold-400 font-medium tracking-wide uppercase">BERITA PENTING X-7</p>
+                </div>
+            </div>
+            
+            <!-- Tombol Navigasi Header -->
+            <div class="flex items-center gap-1.5 sm:gap-2">
+                <a href="BERITA.html.html" class="px-3 py-1.5 rounded-xl border border-white/20 bg-white/10 hover:bg-white/20 text-xs font-semibold tracking-wider transition-all shadow-sm">BERITA</a>
+                <a href="bukukas.html" class="px-3 py-1.5 rounded-xl border border-white/20 bg-white/10 hover:bg-white/20 text-xs font-semibold tracking-wider transition-all shadow-sm">NOTASI</a>
+                <a href="KAS X-7.html" class="px-3 py-1.5 rounded-xl border border-white/20 bg-white/10 hover:bg-white/20 text-xs font-semibold tracking-wider transition-all shadow-sm">KAS</a>
+                <a href="index.html" class="px-3 py-1.5 rounded-xl border border-gold-500/50 bg-gold-500/20 hover:bg-gold-500/30 text-gold-400 text-xs font-bold tracking-wider transition-all shadow-sm">KELUAR</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="flex-1 w-full max-w-5xl mx-auto px-3.5 sm:px-6 py-6 sm:py-8 space-y-6">
+            <img src="cropped-logo-smanika-png-3240x3240-01.png" alt="SMANIKA" class="gambar-tengah">
+            <h3 style="text-align: center;">PROFIL X-7 SMAN 1 KRIAN</h3>
+
+            <h1>WALI KELAS X-7</h1>
+            <button onclick="alert('Bu Ditya Rifka R, S.pd')" class="siswa">BU DITYA</button>
+            <h1>KETUA KELAS X-7</h1>
+            <button onclick="alert('DANU KETUA')" class="siswa">DANU AERLANGGA</button>
+            <h1>WAKIL KETUA KELAS X-7</h1>
+            <button onclick="alert('keylin Wakil')" class="siswa">KEYLIN NICHELE TANAKA</button>
+            <h1>SEKRETARIS I X-7</h1>
+            <button onclick="alert('Mufidah sekretaris I')" class="siswa">MUFIDAH DINDA NUR S</button>
+            <h1>SEKRETARIS II X-7</h1>
+            <button onclick="alert('Adin sekretaris II')" class="siswa">ADINDA MARETA T</button>
+            <h1>BENDAHARA I X-7</h1>
+            <button onclick="alert('Nikita bendahara I')" class="siswa">NIKITA PUTRI ALI</button>
+            <h1>BENDAHARA II X-7</h1>
+            <button onclick="alert('HIHUU')" class="siswa">RAFKA ARDIAN SAPUTRA</button>
+
+            <h1>ANGGOTA</h1>
+            <div class="member" style="display: block; justify-content: left;">
+            <a href="KAS X-7.html"><button class="siswa">ACHMAD FACHRI NUR AZZAM</button></a>
+            <a href="KAS X-7.html"><button class="siswa">ADINDA AULIA DZULFA</button></a>
+            <a href="KAS X-7.html"><button class="siswa">AHMAD KAFABIH ALIVIAN</button></a>
+            <a href="KAS X-7.html"><button class="siswa">AKBAR IBRAHIM / AIM</button></a>
+            <a href="KAS X-7.html"><button class="siswa">AKMA NABILA FAIQOH</button></a>
+            <a href="KAS X-7.html"><button class="siswa">ALESHA ABDILLAH A.D</button></a>
+            <a href="KAS X-7.html"><button class="siswa">ALIEF RAMADHAN ECONOV</button></a>
+            <a href="KAS X-7.html"><button class="siswa">ANDIRA ALTHA MAYLA</button></a>
+            <a href="KAS X-7.html"><button class="siswa">ARGA PRATAMA</button></a>
+            <a href="KAS X-7.html"><button class="siswa">ARTALITA YUNIAR S</button></a>
+            <a href="KAS X-7.html"><button class="siswa">BRILLIAN MESSI OZORA</button></a>
+            <a href="KAS X-7.html"><button class="siswa">EKA INDI NUR A</button></a>
+            <a href="KAS X-7.html"><button class="siswa">HAYFA ARETHA ZIZI</button></a>
+            <a href="KAS X-7.html"><button class="siswa">IFWAT ROSSIE A</button></a>
+            <a href="KAS X-7.html"><button class="siswa">LOVELY CANTIKA D.P</button></a>
+            <a href="KAS X-7.html"><button class="siswa">MUHAMMAD ADIB ISFAHREZA</button></a>
+            <a href="KAS X-7.html"><button class="siswa">MUHAMMAD ADZAM SOLAHUDIN</button></a>
+            <a href="KAS X-7.html"><button class="siswa">MUHAMMAD ZAFFIE BALYA BARLAMAN</button></a>
+            <a href="KAS X-7.html"><button class="siswa">NISA DWI PUTRI</button></a>
+            <a href="KAS X-7.html"><button class="siswa">PUTRI DEWI NUR AINI</button></a>
+            <a href="KAS X-7.html"><button class="siswa">RENGGA WAHYU SAPUTRA</button></a>
+            <a href="KAS X-7.html"><button class="siswa">RIZKIA BENING SANTOSO</button></a>
+            <a href="KAS X-7.html"><button class="siswa">SAYYIDAH SOFI</button></a>
+            <a href="KAS X-7.html"><button class="siswa">STEVY BALQIS R.W</button></a>
+            <a href="KAS X-7.html"><button class="siswa">SYAFIQ ALVARO</button></a>
+            <a href="KAS X-7.html"><button class="siswa">THUFAILAH AZKA F</button></a>
+            <a href="KAS X-7.html"><button class="siswa">YASMIN ANINDYA A</button></a>
+            <a href="KAS X-7.html"><button class="siswa">YUSUP KURNIA RAHMAN</button></a>
+            <a href="KAS X-7.html"><button class="siswa">ZAFIRA HASYA P.M</button></a>
+            </div>
+
+    </main>
+
+</body>
+</html>
